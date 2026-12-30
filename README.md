@@ -35,7 +35,7 @@ Instead you can run `occ app:remove push_reconnect`. Open tabs use the app until
 
 ## How it works
 
-The browser library [@nextcloud/notify_push](https://github.com/nextcloud-libraries/nextcloud-notify_push) requests a login token before it connects. If that request fails, it never tries again.
+The browser library [@nextcloud/notify_push](https://github.com/nextcloud-libraries/notify_push-client) requests a login token before it connects. If that request fails, it never tries again.
 
 The app loads a [small script](js/main.js) on every page. It checks the connection every 10 seconds. If it was unusable for 30 seconds, the script resets the state of the library and sends the event that the library uses to reconnect when the browser is online again.
 
