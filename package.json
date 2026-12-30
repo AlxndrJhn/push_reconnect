@@ -1,0 +1,10 @@
+{
+  "name": "push_reconnect",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "package": "node scripts/package.js"
+  }
+}
