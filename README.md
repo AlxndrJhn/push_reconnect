@@ -12,9 +12,26 @@ You need Nextcloud 32 to 35 with the Client Push app.
 
 1. Download `push_reconnect.tar.gz` from the [releases](https://github.com/AlxndrJhn/push_reconnect/releases).
 2. Unpack it into the `custom_apps` (or `apps`) folder of your Nextcloud.
-3. Enable **Push Reconnect** in the app settings, or run `occ app:enable push_reconnect`.
+3. Click your profile picture in the top right corner and open **Apps**.
+
+   <img src="docs/apps-menu.png" alt="Profile menu of Nextcloud with the entry Apps highlighted" width="307">
+
+4. Choose **Disabled apps** in the sidebar and click **Enable** next to **Push Reconnect**.
+
+   <img src="docs/enable.png" alt="Apps page with Disabled apps and the button Enable of Push Reconnect highlighted" width="700">
+
+Instead of steps 3 and 4 you can run `occ app:enable push_reconnect`.
 
 Its files are not modified, so its updates work as usual.
+
+## Uninstall
+
+1. Open **Apps** as above, choose **Active apps** and click **Disable** next to **Push Reconnect**.
+2. Choose **Disabled apps**, open the **…** menu next to **Push Reconnect** and click **Remove**.
+
+   <img src="docs/remove.png" alt="Menu of Push Reconnect on the Apps page with the entry Remove highlighted" width="700">
+
+Instead you can run `occ app:remove push_reconnect`. Open tabs use the app until you reload them.
 
 ## How it works
 
