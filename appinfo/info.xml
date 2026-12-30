@@ -11,7 +11,7 @@
 	<description><![CDATA[Open Nextcloud tabs can lose their push connection for good when the server restarts. Notifications then arrive up to 15 minutes late until you reload the page. This app reconnects such tabs within a minute.
 
 Requires the Client Push app (notify_push). This is an unofficial add-on. It is not made or supported by the developers of Client Push.]]></description>
-	<version>0.1.0</version>
+	<version>0.1.1</version>
 	<licence>agpl</licence>
 	<author>Alex</author>
 	<namespace>PushReconnect</namespace>
