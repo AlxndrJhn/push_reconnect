@@ -6,6 +6,8 @@
 
 An unofficial add-on for the [Client Push](https://github.com/nextcloud/notify_push) app of Nextcloud. Open Nextcloud tabs can lose their push connection for good, for example when the server restarts. Notifications then arrive up to 15 minutes late until you reload the page. With this app such tabs reconnect within a minute.
 
+You no longer need this app once the browser library of Client Push has fixed the second problem in [nextcloud-libraries/notify_push-client#76](https://github.com/nextcloud-libraries/notify_push-client/issues/76) and your apps use the fixed version.
+
 ## Install
 
 You need Nextcloud 32 to 35 with the Client Push app.
